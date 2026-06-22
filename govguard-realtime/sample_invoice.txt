@@ -1,0 +1,6 @@
+Invoice Number: INV-2024-0892
+Vendor: Roads & Bridges Corp
+Department: Roads and Transport
+Amount: 2500000
+Date: 15-Nov-2024
+Description: Construction of flyover bridge on NH-44
